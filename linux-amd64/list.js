@@ -1,5 +1,6 @@
 
 var soljsonSources = [
+  "solc-linux-amd64-v0.9.0+commit.e1c1dafd",
   "solc-linux-amd64-v0.9.0-pre.1+commit.91c99213",
   "solc-linux-amd64-v0.8.39+commit.ce47f2c8",
   "solc-linux-amd64-v0.8.38+commit.1835d247",
@@ -100,6 +101,7 @@ var soljsonSources = [
   "solc-linux-amd64-v0.4.10+commit.9e8cc01b"
 ];
 var soljsonReleases = {
+  "0.9.0": "solc-linux-amd64-v0.9.0+commit.e1c1dafd",
   "0.8.39": "solc-linux-amd64-v0.8.39+commit.ce47f2c8",
   "0.8.38": "solc-linux-amd64-v0.8.38+commit.1835d247",
   "0.8.37": "solc-linux-amd64-v0.8.37+commit.f401782d",

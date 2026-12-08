@@ -1,5 +1,6 @@
 
 var soljsonSources = [
+  "solc-emscripten-wasm32-v0.9.0+commit.e1c1dafd.js",
   "solc-emscripten-wasm32-v0.9.0-pre.1+commit.91c99213.js",
   "solc-emscripten-wasm32-v0.8.39+commit.ce47f2c8.js",
   "solc-emscripten-wasm32-v0.8.38+commit.1835d247.js",
@@ -111,6 +112,7 @@ var soljsonSources = [
   "solc-emscripten-wasm32-v0.3.6+commit.3fc68da5.js"
 ];
 var soljsonReleases = {
+  "0.9.0": "solc-emscripten-wasm32-v0.9.0+commit.e1c1dafd.js",
   "0.8.39": "solc-emscripten-wasm32-v0.8.39+commit.ce47f2c8.js",
   "0.8.38": "solc-emscripten-wasm32-v0.8.38+commit.1835d247.js",
   "0.8.37": "solc-emscripten-wasm32-v0.8.37+commit.f401782d.js",

@@ -1157,9 +1157,21 @@
       "urls": [
         "dweb:/ipfs/QmaNGRDJUE9sKkwKKqHu8nvaKPUvvShsUmwgByTwLjpnFQ"
       ]
+    },
+    {
+      "path": "solc-windows-amd64-v0.9.0+commit.e1c1dafd.exe",
+      "version": "0.9.0",
+      "build": "commit.e1c1dafd",
+      "longVersion": "0.9.0+commit.e1c1dafd",
+      "keccak256": "0x8e8453476696317af8407ea44397820bfc0192fc1b806f2a15be63af6e87bcdb",
+      "sha256": "0xf8f5135d9efb0f21c4af5bf5cf40b9676dba50636e154c94f7e25497172c5adc",
+      "urls": [
+        "dweb:/ipfs/QmcXDRgAP6VZPLLLYkDrrgMty9SRrGR9wse8aM4pgjsBxn"
+      ]
     }
   ],
   "releases": {
+    "0.9.0": "solc-windows-amd64-v0.9.0+commit.e1c1dafd.exe",
     "0.8.39": "solc-windows-amd64-v0.8.39+commit.ce47f2c8.exe",
     "0.8.38": "solc-windows-amd64-v0.8.38+commit.1835d247.exe",
     "0.8.37": "solc-windows-amd64-v0.8.37+commit.f401782d.exe",
@@ -1263,5 +1275,5 @@
     "0.4.2": "solc-windows-amd64-v0.4.2+commit.af6afb04.zip",
     "0.4.1": "solc-windows-amd64-v0.4.1+commit.4fc6fc2c.zip"
   },
-  "latestRelease": "0.8.39"
+  "latestRelease": "0.9.0"
 }

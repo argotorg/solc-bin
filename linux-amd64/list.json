@@ -1080,9 +1080,21 @@
       "urls": [
         "dweb:/ipfs/Qme41zcYviTJkohkHsUXLJRsgvhm7W9E6RD3wefZSMjZc9"
       ]
+    },
+    {
+      "path": "solc-linux-amd64-v0.9.0+commit.e1c1dafd",
+      "version": "0.9.0",
+      "build": "commit.e1c1dafd",
+      "longVersion": "0.9.0+commit.e1c1dafd",
+      "keccak256": "0xb09c67f736fffdb7650fccc7cdf47a3a3db9213b8ae3161f4c11277cbb6e694b",
+      "sha256": "0x6e88607e4b42b2bf5094d2e4722c2b0f00da68221887f2a65ceaec6e68e1e08c",
+      "urls": [
+        "dweb:/ipfs/QmZLT4rhFy2DbFgeoSAbuhhT38GxsupyGUhiCddcEBU5Z3"
+      ]
     }
   ],
   "releases": {
+    "0.9.0": "solc-linux-amd64-v0.9.0+commit.e1c1dafd",
     "0.8.39": "solc-linux-amd64-v0.8.39+commit.ce47f2c8",
     "0.8.38": "solc-linux-amd64-v0.8.38+commit.1835d247",
     "0.8.37": "solc-linux-amd64-v0.8.37+commit.f401782d",
@@ -1179,5 +1191,5 @@
     "0.4.11": "solc-linux-amd64-v0.4.11+commit.68ef5810",
     "0.4.10": "solc-linux-amd64-v0.4.10+commit.9e8cc01b"
   },
-  "latestRelease": "0.8.39"
+  "latestRelease": "0.9.0"
 }

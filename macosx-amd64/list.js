@@ -1,5 +1,6 @@
 
 var soljsonSources = [
+  "solc-macosx-amd64-v0.9.0+commit.e1c1dafd",
   "solc-macosx-amd64-v0.9.0-pre.1+commit.91c99213",
   "solc-macosx-amd64-v0.8.39+commit.ce47f2c8",
   "solc-macosx-amd64-v0.8.38+commit.1835d247",
@@ -111,6 +112,7 @@ var soljsonSources = [
   "solc-macosx-amd64-v0.3.6+commit.988fe5e5"
 ];
 var soljsonReleases = {
+  "0.9.0": "solc-macosx-amd64-v0.9.0+commit.e1c1dafd",
   "0.8.39": "solc-macosx-amd64-v0.8.39+commit.ce47f2c8",
   "0.8.38": "solc-macosx-amd64-v0.8.38+commit.1835d247",
   "0.8.37": "solc-macosx-amd64-v0.8.37+commit.f401782d",
