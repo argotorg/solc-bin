@@ -25364,6 +25364,18 @@
       ]
     },
     {
+      "path": "soljson-v0.9.0-nightly.2026.12.7+commit.389bc56e.js",
+      "version": "0.9.0",
+      "prerelease": "nightly.2026.12.7",
+      "build": "commit.389bc56e",
+      "longVersion": "0.9.0-nightly.2026.12.7+commit.389bc56e",
+      "keccak256": "0xd2dc9bfd13e81239973e53c89ed8acc9ab2713917dc2d8869beac680b24daeb8",
+      "sha256": "0x69823f3817855e40a671be6d1580a97b5f9cbdfcdf6416cbd5431605fffc1a28",
+      "urls": [
+        "dweb:/ipfs/QmUkBviYVM6PNQtQG2Yx3fnRnQV8DLnseKmNib5pyktu2T"
+      ]
+    },
+    {
       "path": "soljson-v0.9.0-pre.1+commit.91c99213.js",
       "version": "0.9.0",
       "prerelease": "pre.1",

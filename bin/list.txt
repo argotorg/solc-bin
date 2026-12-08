@@ -1,4 +1,5 @@
 soljson-v0.9.0-pre.1+commit.91c99213.js
+soljson-v0.9.0-nightly.2026.12.7+commit.389bc56e.js
 soljson-v0.9.0-nightly.2026.12.5+commit.bd3995f1.js
 soljson-v0.9.0-nightly.2026.12.4+commit.d3e9fb9e.js
 soljson-v0.9.0-nightly.2026.12.3+commit.f0e78708.js
