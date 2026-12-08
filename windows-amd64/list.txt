@@ -1,3 +1,4 @@
+solc-windows-amd64-v0.9.0+commit.e1c1dafd.exe
 solc-windows-amd64-v0.9.0-pre.1+commit.91c99213.exe
 solc-windows-amd64-v0.8.39+commit.ce47f2c8.exe
 solc-windows-amd64-v0.8.38+commit.1835d247.exe

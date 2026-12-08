@@ -1,5 +1,6 @@
 
 var soljsonSources = [
+  "soljson-v0.9.0+commit.e1c1dafd.js",
   "soljson-v0.9.0-pre.1+commit.91c99213.js",
   "soljson-v0.9.0-nightly.2026.12.7+commit.389bc56e.js",
   "soljson-v0.9.0-nightly.2026.12.5+commit.bd3995f1.js",
@@ -2128,6 +2129,7 @@ var soljsonSources = [
   "soljson-v0.1.1+commit.6ff4cd6.js"
 ];
 var soljsonReleases = {
+  "0.9.0": "soljson-v0.9.0+commit.e1c1dafd.js",
   "0.8.39": "soljson-v0.8.39+commit.ce47f2c8.js",
   "0.8.38": "soljson-v0.8.38+commit.1835d247.js",
   "0.8.37": "soljson-v0.8.37+commit.f401782d.js",

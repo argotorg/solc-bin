@@ -25386,9 +25386,21 @@
       "urls": [
         "dweb:/ipfs/QmZE7xVitBNd6uXj412MysvCTyRWU7tSqtG6vksFvwriEp"
       ]
+    },
+    {
+      "path": "soljson-v0.9.0+commit.e1c1dafd.js",
+      "version": "0.9.0",
+      "build": "commit.e1c1dafd",
+      "longVersion": "0.9.0+commit.e1c1dafd",
+      "keccak256": "0x069c1a107064c325d94a584dce86221f7aafb6a31eddbc68b1d56ae6e75a6ed3",
+      "sha256": "0xfabe7068273d0f13963cddfb438efc5f285c4429b5f602057e7e9c99d2a9b2cb",
+      "urls": [
+        "dweb:/ipfs/QmSP9wreUDpequZ5yHH9sqaX2Eih5jpVcNeA6B1GAVCJvY"
+      ]
     }
   ],
   "releases": {
+    "0.9.0": "soljson-v0.9.0+commit.e1c1dafd.js",
     "0.8.39": "soljson-v0.8.39+commit.ce47f2c8.js",
     "0.8.38": "soljson-v0.8.38+commit.1835d247.js",
     "0.8.37": "soljson-v0.8.37+commit.f401782d.js",
@@ -25512,5 +25524,5 @@
     "0.1.2": "soljson-v0.1.2+commit.d0d36e3.js",
     "0.1.1": "soljson-v0.1.1+commit.6ff4cd6.js"
   },
-  "latestRelease": "0.8.39"
+  "latestRelease": "0.9.0"
 }

@@ -1,5 +1,6 @@
 
 var soljsonSources = [
+  "solc-windows-amd64-v0.9.0+commit.e1c1dafd.exe",
   "solc-windows-amd64-v0.9.0-pre.1+commit.91c99213.exe",
   "solc-windows-amd64-v0.8.39+commit.ce47f2c8.exe",
   "solc-windows-amd64-v0.8.38+commit.1835d247.exe",
@@ -107,6 +108,7 @@ var soljsonSources = [
   "solc-windows-amd64-v0.4.1+commit.4fc6fc2c.zip"
 ];
 var soljsonReleases = {
+  "0.9.0": "solc-windows-amd64-v0.9.0+commit.e1c1dafd.exe",
   "0.8.39": "solc-windows-amd64-v0.8.39+commit.ce47f2c8.exe",
   "0.8.38": "solc-windows-amd64-v0.8.38+commit.1835d247.exe",
   "0.8.37": "solc-windows-amd64-v0.8.37+commit.f401782d.exe",
