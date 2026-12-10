@@ -1,5 +1,6 @@
 
 var soljsonSources = [
+  "soljson-v0.9.1-nightly.2026.12.9+commit.a458690c.js",
   "soljson-v0.9.1-nightly.2026.12.8+commit.2f47aa10.js",
   "soljson-v0.9.0+commit.e1c1dafd.js",
   "soljson-v0.9.0-pre.1+commit.91c99213.js",
